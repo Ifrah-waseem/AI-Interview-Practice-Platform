@@ -1,0 +1,17 @@
+# Never commit real secrets — this is the most important line in this file
+.env
+
+# Virtual environment — huge, machine-specific, everyone regenerates their own
+backend/venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Any local database file, if you experiment with one later
+*.db
+
+# OS/editor clutter
+.DS_Store
+Thumbs.db

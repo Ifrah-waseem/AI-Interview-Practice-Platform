@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Interview Room — AI Interview Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-fx" aria-hidden="true">
+    <div class="bg-wave bg-wave-1"></div>
+    <div class="bg-wave bg-wave-2"></div>
+    <div class="bg-wave bg-wave-3"></div>
+    <div class="bg-ring bg-ring-1"></div>
+    <div class="bg-ring bg-ring-2"></div>
+    <div class="bg-ring bg-ring-3"></div>
+    <div id="particle-field" class="particle-field"></div>
+  </div>
+
+  <!-- ============================================================
+       SCREEN 1: HOME — full landing page (nav, hero, features,
+       how-it-works, then the actual start form + footer)
+  ============================================================ -->
+  <section id="home-screen" class="screen">
+
+    <!-- ---------- NAV ---------- -->
+    <nav class="nav">
+      <div class="brand">
+        <span class="brand-mark">◆</span>
+        The Interview Room
+      </div>
+      <div class="nav-links">
+        <a href="#home-screen">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+
+    <!-- ---------- HERO ---------- -->
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="badge">✦ Practice smarter, not harder</p>
+        <h1>Walk into your next interview<br><span class="grad">already having done it once.</span></h1>
+        <p class="subhead">
+          Paste a job description. An AI interviewer asks you real
+          questions for that exact role, then breaks down what to fix
+          — with a rewritten example of a strong answer.
+        </p>
+        <div class="hero-actions">
+          <button id="hero-cta-btn" class="primary-btn" type="button">Start Practicing Now →</button>
+          <button id="how-it-works-btn" class="ghost-btn" type="button">▶ See How It Works</button>
+        </div>
+      </div>
+
+      <aside class="hero-preview" aria-hidden="true">
+        <div class="preview-card">
+          <div class="preview-card-header">
+            <span>AI Interview Session</span>
+            <span class="status-pill"><span class="rec-dot"></span> Active</span>
+          </div>
+          <div class="preview-line">
+            <span class="avatar avatar-bot">🤖</span>
+            <div class="bubble-preview interviewer">
+              Tell me about a time you had to debug something under pressure.
+            </div>
+          </div>
+          <div class="preview-line reverse">
+            <span class="avatar avatar-user">🙂</span>
+            <div class="bubble-preview candidate">
+              Sure — our API started returning 500s right before a client demo...
+            </div>
+          </div>
+          <div class="preview-line">
+            <span class="avatar avatar-bot">🤖</span>
+            <div class="bubble-preview interviewer">
+              Good instinct staying calm. What did you check first?
+            </div>
+          </div>
+          <div class="preview-line">
+            <span class="avatar avatar-bot">🤖</span>
+            <div class="bubble-preview interviewer typing-bubble">
+              <span class="typing-dot"></span>
+              <span class="typing-dot"></span>
+              <span class="typing-dot"></span>
+            </div>
+          </div>
+          <div class="preview-input">
+            <span>Type your answer…</span>
+            <span class="send-dot">➤</span>
+          </div>
+        </div>
+        <div class="floating-badge">✓ Feedback ready</div>
+      </aside>
+    </header>
+
+    <!-- ---------- FEATURES ---------- -->
+    <section id="features" class="features">
+      <p class="eyebrow center">What you get</p>
+      <h2 class="section-title">Everything you need to walk in prepared</h2>
+
+      <div class="feature-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon icon-violet">💬</div>
+          <h3>AI-Powered Interviews</h3>
+          <p>Realistic questions generated from the exact job description you paste in.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon icon-green">⚡</div>
+          <h3>Instant Feedback</h3>
+          <p>The moment you finish, get specific, honest feedback on your answers.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon icon-orange">📝</div>
+          <h3>Rewritten Answers</h3>
+          <p>See your weakest answer rewritten as a strong example — not just told "improve this."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- HOW IT WORKS ---------- -->
+    <section id="how-it-works" class="how-it-works">
+      <p class="eyebrow center">The process</p>
+      <h2 class="section-title">Three steps, no clock watching</h2>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-number">01</div>
+          <h3>Paste the job</h3>
+          <p>Drop in a job title and description — real or hypothetical.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">02</div>
+          <h3>Answer at your own pace</h3>
+          <p>The AI interviewer asks role-specific questions, one at a time, based on how you answer — go as long as you want.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">03</div>
+          <h3>Get real feedback</h3>
+          <p>Strengths, gaps to fix, and one answer rewritten as a strong example — whenever you're ready.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- START FORM (the real entry point) ---------- -->
+    <section id="start" class="start-section">
+      <div class="start-card">
+        <p class="eyebrow center">Ready when you are</p>
+        <h2 class="section-title">Start your practice interview</h2>
+
+        <form id="start-form">
+          <label for="name-input">Your name</label>
+          <input
+            id="name-input"
+            type="text"
+            placeholder="e.g. Alex"
+            required
+          />
+
+          <label for="role-input">Role you're applying for</label>
+          <input
+            id="role-input"
+            type="text"
+            placeholder="e.g. Junior Backend Developer"
+            required
+          />
+
+          <label for="jd-input">Job description (paste it, or just describe the role)</label>
+          <textarea
+            id="jd-input"
+            rows="5"
+            placeholder="Paste the job description here. If you don't have one, just describe the role in a sentence or two."
+            required
+          ></textarea>
+
+          <button type="submit" id="start-btn">
+            Start Interview
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ---------- PRICING ---------- -->
+    <section id="pricing" class="pricing">
+      <p class="eyebrow center">Pricing</p>
+      <h2 class="section-title">One plan. Everything included.</h2>
+
+      <div class="price-box reveal">
+        <div class="price-box-glow"></div>
+        <p class="price-tag">$0<span>/forever</span></p>
+        <p class="price-sub">No credit card. No trial. No catch.</p>
+        <ul class="price-list">
+          <li>✓ Unlimited practice interviews</li>
+          <li>✓ AI-generated, role-specific questions</li>
+          <li>✓ Feedback with rewritten example answers</li>
+        </ul>
+        <button id="pricing-cta-btn" class="primary-btn full-width" type="button">Start Practicing Now →</button>
+      </div>
+    </section>
+
+    <!-- ---------- FOOTER ---------- -->
+    <footer class="footer">
+      <div class="footer-col" id="about">
+        <h4>About</h4>
+        <p>Built as a full-stack project: HTML, CSS, and JavaScript on the frontend, FastAPI on the backend.</p>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ============================================================
+       SCREEN 2: CHAT — the actual interview
+  ============================================================ -->
+  <section id="chat-screen" class="screen hidden">
+    <header class="chat-topbar">
+      <div class="chat-role">
+        <span class="rec-dot"></span>
+        <div>
+          <p class="chat-role-label">Interviewing for</p>
+          <p id="chat-role-name" class="chat-role-name">—</p>
+        </div>
+      </div>
+      <p id="question-counter" class="question-counter">Question 1</p>
+    </header>
+
+    <div id="chat-log" class="chat-log"></div>
+
+    <form id="chat-form" class="chat-input-bar">
+      <textarea
+        id="answer-input"
+        rows="2"
+        placeholder="Type your answer..."
+        required
+      ></textarea>
+      <button type="submit" id="send-btn">Send</button>
+    </form>
+
+    <button id="feedback-btn" class="feedback-cta hidden" type="button">
+      Finish and Get My Feedback →
+    </button>
+  </section>
+
+  <!-- ============================================================
+       SCREEN 3: FEEDBACK
+  ============================================================ -->
+  <section id="feedback-screen" class="screen hidden">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        The Interview Room
+      </div>
+    </header>
+
+    <div class="feedback-wrap">
+      <p class="eyebrow">Your results</p>
+      <h1>Interview Feedback</h1>
+
+      <div id="feedback-card" class="feedback-card">
+        <p id="feedback-loading">Reviewing your answers...</p>
+        <pre id="feedback-text" class="feedback-text hidden"></pre>
+      </div>
+
+      <button id="restart-btn" class="secondary-btn" type="button">
+        Start a New Interview
+      </button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
